@@ -38,7 +38,8 @@
   "emailing": "nodemon index.js",
   "client": "npm run start --prefix client",
   "dev": "concurrently \"npm run emailing\" \"npm run client\"",
-  "build": "npm install --prefix client && npm run build --prefix client"
+  "build": "npm install && npm install --prefix client && npm run build --prefix client"
+
 },
   "eslintConfig": {
     "extends": [
