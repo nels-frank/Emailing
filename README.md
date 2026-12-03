@@ -14,7 +14,7 @@ https://emailing-kguj.onrender.com/
 
 ## 📸 Project Preview
 
-![Landing Page](public/HeroSection.JPG)
+![Landing Page](public/SurveyFormTabView.JPG)
 
 ---
 
@@ -80,7 +80,7 @@ https://emailing-kguj.onrender.com/
 
 ### Mobile Stripe Payment
 
-![Mobile Stripe Payment](public/MobileView-StripPayment.png.JPG)
+![Mobile Stripe Payment](public/StripPaymentMibileView.JPG)
 
 ---
 
