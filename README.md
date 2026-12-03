@@ -416,7 +416,7 @@ I build modern web applications and business systems that solve real-world probl
 https://github.com/nels-frank
 
 **LinkedIn:**
-https://www.linkedin.com/in/adzua-frank-523302324/
+https://www.linkedin.com/in/terhemen-adzua-523302324/
 
 **Email:**
 [frankadzua@gmail.com](mailto:frankadzua@gmail.com)
