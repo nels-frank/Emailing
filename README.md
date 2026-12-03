@@ -8,7 +8,7 @@ A full-stack web application designed to provide individuals and organizations w
 
 ## 🚀 Live Project
 
-https://emailing-mz0f.onrender.com
+https://emailing-kguj.onrender.com/
 
 ---
 
