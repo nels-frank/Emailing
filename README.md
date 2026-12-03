@@ -14,7 +14,7 @@ https://emailing-kguj.onrender.com/
 
 ## 📸 Project Preview
 
-![Landing Page](public/LandingPage.JPG)
+![Landing Page](public/HeroSection.JPG)
 
 ---
 
@@ -40,7 +40,7 @@ https://emailing-kguj.onrender.com/
 
 ### Landing Page
 
-![Landing Page](public/LandingPage.JPG)
+![Landing Page](public/HeroSection.JPG)
 
 ### Dashboard
 
@@ -48,7 +48,7 @@ https://emailing-kguj.onrender.com/
 
 ### Create Survey
 
-![Create Survey](public/CreateSurvey.JPG)
+![Create Survey](public/SurveyFormTabView.JPG)
 
 ### Survey Review
 
@@ -60,7 +60,7 @@ https://emailing-kguj.onrender.com/
 
 ### Stripe Payment
 
-![Stripe Payment](public/StripePayment.JPG)
+![Stripe Payment](public/MobileView-StripPayment.png.JPG)
 
 ---
 
@@ -68,23 +68,19 @@ https://emailing-kguj.onrender.com/
 
 ### Mobile Landing Page
 
-![Mobile Landing Page](public/MobilView-LandingPage.png)
-
-### Mobile Authentication
-
-![Mobile Authentication](public/MobileView-Authentication.png)
+![Mobile Landing Page](public/MobileViewLandingPage.JPG)
 
 ### Mobile Dashboard
 
-![Mobile Dashboard](public/MobileView-Dashboard.png)
+![Mobile Dashboard](public/DashboardMobileView.JPG)
 
 ### Mobile Create Survey
 
-![Mobile Create Survey](public/MobileView-CreateSurvey.png)
+![Mobile Create Survey](public/SurveyFormMobileView.JPG)
 
 ### Mobile Stripe Payment
 
-![Mobile Stripe Payment](public/MobileView-StripPayment.png)
+![Mobile Stripe Payment](public/MobileView-StripPayment.png.JPG)
 
 ---
 
